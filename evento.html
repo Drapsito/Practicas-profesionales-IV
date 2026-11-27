@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle del evento</title>
+</head>
+<body>
+    <!-- ENCABEZADO PRINCIPAL -->
+    <header>
+        <h1>Feria de tecnologia</h1>
+        <p>Informacion del evento.</p>
+    </header>
+
+    <!-- MENU DE NAVEGACION -->
+    <nav aria-label="Navegacion principal">
+        <ul>
+            <li><a href="index.html">Volver al catalogo</a></li>
+            <li><a href="evento.html">Detalle del evento</a></li>
+        </ul>
+    </nav>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+        <!-- INFORMACION DEL EVENTO -->
+        <section aria-labelledby="titulo-informacion">
+            <h2 id="titulo-informacion">Informacion general</h2>
+            <article>
+                <h3>Sobre la feria</h3>
+                <p>La feria presenta proyectos y experiencias relacionadas con la tecnologia.</p>
+                <p><strong>Fecha:</strong> 15 de diciembre de 2026</p>
+                <p><strong>Lugar:</strong> Auditorio principal</p>
+                <p><strong>Horario:</strong> 09:00 a 16:00</p>
+            </article>
+        </section>
+
+        <!-- FORMULARIO DE CONTACTO -->
+        <section aria-labelledby="titulo-contacto">
+            <h2 id="titulo-contacto">Solicitar informacion</h2>
+            <form action="#" method="get">
+                <p>
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" autocomplete="name" required>
+                </p>
+
+                <p>
+                    <label for="correo">Correo electronico:</label>
+                    <input type="email" id="correo" name="correo" autocomplete="email" required>
+                </p>
+
+                <p>
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+                </p>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+        <!-- ENLACE PARA REGRESAR AL CATALOGO -->
+        <p><a href="index.html">Regresar al catalogo</a></p>
+    </main>
+
+    <!-- PIE DE PAGINA -->
+    <footer>
+        <p>Catalogo de eventos - Proyecto de practica</p>
+    </footer>
+</body>
+</html>
