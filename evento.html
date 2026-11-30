@@ -3,67 +3,80 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Detalle del evento</title>
+    <meta name="description" content="Información y formulario de contacto de la Feria de tecnología.">
+    <title>Feria de tecnología | Catálogo de eventos</title>
+    <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
-    <!-- ENCABEZADO PRINCIPAL -->
-    <header>
-        <h1>Feria de tecnologia</h1>
-        <p>Informacion del evento.</p>
+    <header class="hero hero-compacto">
+        <nav class="navegacion contenedor" aria-label="Navegación principal">
+            <a class="marca" href="index.html">EVENT<span>OS</span></a>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a class="activo" href="evento.html" aria-current="page">Detalle del evento</a></li>
+            </ul>
+        </nav>
+        <div class="hero-contenido contenedor">
+            <p class="etiqueta">AGENDA DESTACADA · 2026</p>
+            <h1>Feria de <span>tecnología.</span></h1>
+            <p>Ideas, proyectos y experiencias que acercan el futuro.</p>
+        </div>
     </header>
 
-    <!-- MENU DE NAVEGACION -->
-    <nav aria-label="Navegacion principal">
-        <ul>
-            <li><a href="index.html">Volver al catalogo</a></li>
-            <li><a href="evento.html">Detalle del evento</a></li>
-        </ul>
-    </nav>
-
-    <!-- CONTENIDO PRINCIPAL -->
-    <main>
-        <!-- INFORMACION DEL EVENTO -->
+    <main class="contenedor contenido-principal">
         <section aria-labelledby="titulo-informacion">
-            <h2 id="titulo-informacion">Informacion general</h2>
-            <article>
-                <h3>Sobre la feria</h3>
-                <p>La feria presenta proyectos y experiencias relacionadas con la tecnologia.</p>
-                <p><strong>Fecha:</strong> 15 de diciembre de 2026</p>
-                <p><strong>Lugar:</strong> Auditorio principal</p>
-                <p><strong>Horario:</strong> 09:00 a 16:00</p>
+            <div class="encabezado-seccion">
+                <div>
+                    <p class="etiqueta etiqueta-oscura">CONOCE MÁS</p>
+                    <h2 id="titulo-informacion">Información del evento</h2>
+                </div>
+                <a class="enlace-volver" href="index.html">← Volver al catálogo</a>
+            </div>
+            <article class="panel-informacion">
+                <div>
+                    <span class="categoria">SOBRE EL EVENTO</span>
+                    <h3>Un encuentro con la innovación</h3>
+                    <p>La feria presenta proyectos y experiencias relacionadas con la tecnología. Será una oportunidad para conocer propuestas, explorar herramientas y compartir conocimientos en un ambiente dedicado a la innovación.</p>
+                </div>
+                <div class="datos-evento">
+                    <div class="dato"><span aria-hidden="true">▦</span><p><strong>Fecha</strong>15 de diciembre de 2026</p></div>
+                    <div class="dato"><span aria-hidden="true">⌖</span><p><strong>Lugar</strong>Auditorio principal</p></div>
+                    <div class="dato"><span aria-hidden="true">◷</span><p><strong>Horario</strong>09:00 a 16:00</p></div>
+                </div>
             </article>
         </section>
 
-        <!-- FORMULARIO DE CONTACTO -->
-        <section aria-labelledby="titulo-contacto">
-            <h2 id="titulo-contacto">Solicitar informacion</h2>
-            <form action="#" method="get">
-                <p>
-                    <label for="nombre">Nombre:</label>
-                    <input type="text" id="nombre" name="nombre" autocomplete="name" required>
-                </p>
-
-                <p>
-                    <label for="correo">Correo electronico:</label>
-                    <input type="email" id="correo" name="correo" autocomplete="email" required>
-                </p>
-
-                <p>
-                    <label for="mensaje">Mensaje:</label>
-                    <textarea id="mensaje" name="mensaje" rows="4"></textarea>
-                </p>
-
-                <button type="submit">Enviar</button>
+        <section class="seccion-contacto" aria-labelledby="titulo-contacto">
+            <div class="contacto-intro">
+                <p class="etiqueta etiqueta-oscura">¿TIENES DUDAS?</p>
+                <h2 id="titulo-contacto">Solicita información</h2>
+                <p>Completa el formulario y cuéntanos qué necesitas saber sobre la feria.</p>
+            </div>
+            <form class="formulario" action="#" method="get">
+                <div class="campo">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" autocomplete="name" required>
+                </div>
+                <div class="campo">
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email" id="correo" name="correo" placeholder="nombre@correo.com" autocomplete="email" required>
+                </div>
+                <div class="campo">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu consulta..."></textarea>
+                </div>
+                <button class="boton boton-principal" type="submit">Enviar consulta <span aria-hidden="true">→</span></button>
+                <p class="nota-formulario">Formulario de demostración HTML; no envía datos a un servidor.</p>
             </form>
         </section>
-
-        <!-- ENLACE PARA REGRESAR AL CATALOGO -->
-        <p><a href="index.html">Regresar al catalogo</a></p>
+        <p class="regreso-final"><a class="enlace-volver" href="index.html">← Regresar al catálogo de eventos</a></p>
     </main>
 
-    <!-- PIE DE PAGINA -->
-    <footer>
-        <p>Catalogo de eventos - Proyecto de practica</p>
+    <footer class="pie">
+        <div class="contenedor pie-contenido">
+            <a class="marca marca-pie" href="index.html">EVENT<span>OS</span></a>
+            <p>Catálogo de eventos · Proyecto de práctica HTML y CSS</p>
+        </div>
     </footer>
 </body>
 </html>

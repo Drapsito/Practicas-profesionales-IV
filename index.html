@@ -3,42 +3,63 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Catalogo de eventos</title>
+    <meta name="description" content="Explora eventos y actividades disponibles en nuestro catálogo.">
+    <title>Catálogo de eventos</title>
+    <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
-    <!-- ENCABEZADO PRINCIPAL -->
-    <header>
-        <h1>Catalogo de eventos</h1>
-        <p>Encuentra actividades y eventos disponibles.</p>
+    <header class="hero">
+        <nav class="navegacion contenedor" aria-label="Navegación principal">
+            <a class="marca" href="index.html">EVENT<span>OS</span></a>
+            <ul>
+                <li><a class="activo" href="index.html" aria-current="page">Inicio</a></li>
+                <li><a href="evento.html">Detalle del evento</a></li>
+            </ul>
+        </nav>
+        <div class="hero-contenido contenedor">
+            <p class="etiqueta">DESCUBRE · PARTICIPA · CONECTA</p>
+            <h1>Encuentra tu próximo<br><span>gran evento.</span></h1>
+            <p>Explora actividades, conoce nuevas ideas y vive experiencias que inspiran.</p>
+            <a class="boton boton-claro" href="#eventos">Explorar eventos <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-decoracion" aria-hidden="true">✳</div>
     </header>
 
-    <!-- MENU DE NAVEGACION -->
-    <nav aria-label="Navegacion principal">
-        <ul>
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="evento.html">Detalle del evento</a></li>
-        </ul>
-    </nav>
-
-    <!-- CONTENIDO PRINCIPAL -->
-    <main>
-        <!-- SECCION DEL CATALOGO -->
+    <main class="contenedor contenido-principal" id="eventos">
         <section aria-labelledby="titulo-catalogo">
-            <h2 id="titulo-catalogo">Eventos disponibles</h2>
+            <div class="encabezado-seccion">
+                <div>
+                    <p class="etiqueta etiqueta-oscura">AGENDA DESTACADA</p>
+                    <h2 id="titulo-catalogo">Eventos disponibles</h2>
+                </div>
+                <p class="texto-secundario">Una experiencia para aprender, crear y compartir.</p>
+            </div>
 
-            <!-- TARJETA DE UN EVENTO -->
-            <article>
-                <h3>Feria de tecnologia</h3>
-                <p>Conoce proyectos, herramientas y novedades tecnologicas.</p>
-                <p><strong>Fecha:</strong> 15 de diciembre de 2026</p>
-                <a href="evento.html">Ver detalle del evento</a>
+            <article class="tarjeta-evento">
+                <div class="evento-grafico" aria-label="Ilustración abstracta relacionada con tecnología">
+                    <span class="grafico-icono" aria-hidden="true">⌘</span>
+                    <span class="grafico-texto">TECH<br>FEST 2026</span>
+                    <span class="grafico-circulo" aria-hidden="true"></span>
+                </div>
+                <div class="evento-contenido">
+                    <span class="categoria">TECNOLOGÍA · INNOVACIÓN</span>
+                    <h3>Feria de tecnología</h3>
+                    <p>Conoce proyectos, herramientas y novedades tecnológicas. Un espacio para descubrir ideas y conectar con personas apasionadas por la innovación.</p>
+                    <div class="evento-meta">
+                        <span><strong>Fecha</strong> 15 de diciembre de 2026</span>
+                        <span><strong>Horario</strong> 09:00 – 16:00</span>
+                    </div>
+                    <a class="boton boton-principal" href="evento.html">Ver detalle del evento <span aria-hidden="true">→</span></a>
+                </div>
             </article>
         </section>
     </main>
 
-    <!-- PIE DE PAGINA -->
-    <footer>
-        <p>Catalogo de eventos - Proyecto de practica</p>
+    <footer class="pie">
+        <div class="contenedor pie-contenido">
+            <a class="marca marca-pie" href="index.html">EVENT<span>OS</span></a>
+            <p>Catálogo de eventos · Proyecto de práctica HTML y CSS</p>
+        </div>
     </footer>
 </body>
 </html>
